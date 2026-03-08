@@ -1,6 +1,6 @@
 // 1. buildscript 블록이 반드시 맨 위로 와야 합니다.
 buildscript {
-    ext.kotlin_version = '1.9.0'
+    ext.kotlin_version = '2.1.0'
     repositories {
         google()
         mavenCentral()

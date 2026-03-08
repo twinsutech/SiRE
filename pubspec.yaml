@@ -3,7 +3,7 @@ description: "Solo Investor Real Estate App"
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
-version: 1.0.0+45
+version: 1.0.0+47
 
 environment:
   sdk: '>=3.4.1 <4.0.0'
@@ -17,9 +17,11 @@ dependencies:
     sdk: flutter
 
   # 안드로이드 전용 기능을 명시적으로 제어하고 싶을 때(환불 처리)
-  in_app_purchase_android: ^0.3.6+7
+  #in_app_purchase_android: ^0.3.6+7
+
   # 인앤결제(IAP)
-  in_app_purchase: ^3.2.0
+  #in_app_purchase: ^3.2.0
+  in_app_purchase: ^3.2.3
 
   # 1. 상태 관리
   flutter_riverpod: ^2.6.1
@@ -36,7 +38,7 @@ dependencies:
 
   # 3. UI 및 차트
   fl_chart: ^0.66.0
-  intl: ^0.19.0
+  intl: ^0.20.2
   google_fonts: ^6.1.0
   flutter_slidable: ^3.0.1
   percent_indicator: ^4.2.3
