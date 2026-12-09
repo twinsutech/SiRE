@@ -3,7 +3,7 @@ description: "Solo Investor Real Estate App"
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
-version: 1.0.0+47
+version: 1.0.0+48
 
 environment:
   sdk: '>=3.4.1 <4.0.0'
@@ -21,7 +21,8 @@ dependencies:
 
   # 인앤결제(IAP)
   #in_app_purchase: ^3.2.0
-  in_app_purchase: ^3.2.3
+  #in_app_purchase: ^3.2.3
+  in_app_purchase: ^3.3.1
 
   # 1. 상태 관리
   flutter_riverpod: ^2.6.1
